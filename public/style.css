@@ -1,0 +1,56 @@
+body {
+  background: #0f172a;
+  color: white;
+  font-family: Arial;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+.app {
+  width: 420px;
+}
+
+.download {
+  background: #1e293b;
+  border-radius: 10px;
+  padding: 10px;
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.thumb {
+  width: 80px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.info {
+  flex: 1;
+}
+
+.title {
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.bar {
+  height: 8px;
+  background: #334155;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  width: 0%;
+  background: #22c55e;
+  transition: width 0.2s;
+}
+
+.percent {
+  font-size: 12px;
+  margin-top: 4px;
+}
